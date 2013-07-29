@@ -17,3 +17,22 @@ This presentation is going to divide in two parts :
 * Go to : File -> New -> Project...
 * A wizard opened called _New Project_ : Select Folder Maven -> Maven Project -> Click on Next button
 ![New Project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/Wizard_newProject_Maven.png)
+
+* The next step consists to specify the kind of output the new k3 project will be
+![New Maven Project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/New_Maven_Project.png)
+
+* This step allows to select the good k3 project expected
+    * Check the box "_Include Snapshot archetypes_"
+    * In Field "_Filter_" : key in "fr.irisa.triskell"
+    * Select and Click on the next button
+![Archetype choice](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/Maven_GroupId_Selection.png)
+
+* This is the final step, it consists to feature information about of the new k3 project
+* Click on Finish button
+![Information about new k3 project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/newArchetypeProject.png)
+
+* **A New Project has just been created in workspace**
+
+# Creation of a new K3 project with Maven
+### Prerequisite
+* Have maven installed on the machin : [link to download it](http://maven.apache.org/download.cgi) 
