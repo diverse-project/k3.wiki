@@ -41,9 +41,9 @@ This presentation is going to divide in two parts :
 * open a console and go to the path where the project should be created
 * key this following maven command : > mvn archetype:generate -DarchetypeGroupId=fr.irisa.triskell -DarchetypeArtifactId=k3-archetype <
 * the execution of this command pulls 4 requests :
-    * GroupId
-    * ArtifactId
-    * validation of numero of version
-    * validation of the encoding
+    1. GroupId
+    2. ArtifactId
+    3. version
+    4. validation of the encoding
 See the red answers in the picture below
-![maven answers requests] (exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/MavenCommandLine.png)
+![Maven red answer of requests](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/MavenCommandLine.png)
