@@ -22,8 +22,8 @@ This presentation is going to divide in two parts :
 ![New Maven Project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/New_Maven_Project.png)
 
 * This step allows to select the good k3 project expected
-    * Check the box "_Include Snapshot archetypes_"
-    * In Field "_Filter_" : key in "fr.irisa.triskell"
+    * Check the box _"Include Snapshot archetypes"_
+    * In Field _"Filter"_ : key in "fr.irisa.triskell"
     * Select and Click on the next button
 ![Archetype choice](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/Maven_GroupId_Selection.png)
 
