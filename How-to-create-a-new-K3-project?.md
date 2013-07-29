@@ -35,4 +35,15 @@ This presentation is going to divide in two parts :
 
 # Creation of a new K3 project with Maven
 ### Prerequisite
-* Have maven installed on the machin : [link to download it](http://maven.apache.org/download.cgi) 
+* Have maven installed on the machin : [link to download it](http://maven.apache.org/download.cgi)
+
+### Generate a new K3 project 
+* open a console and go to the path where the project should be created
+* key this following maven command : > mvn archetype:generate -DarchetypeGroupId=fr.irisa.triskell -DarchetypeArtifactId=k3-archetype <
+* the execution of this command pulls 4 requests :
+    * GroupId
+    * ArtifactId
+    * validation of numero of version
+    * validation of the encoding
+See the red answers in the picture below
+![maven answers requests] (exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/MavenCommandLine.png)
