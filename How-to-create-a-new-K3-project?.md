@@ -10,12 +10,12 @@ This presentation is going to divide in two parts :
     * It is recommended to download the full eclipse edition (kepler) which includes automatically [Xtend](http://www.eclipse.org/xtend/index.html)
 * Work on JDK, not on JRE
     * Default installation of eclipse is automatically featured on a JRE
-    * To modify :Window -> Preferences -> Java -> Installed JREs
+    * To modify :Window => Preferences => Java => Installed JREs
 * Have [m2e](http://eclipse.org/m2e/) plugin installed on IDE eclispe 
 
 ### Generate a new K3 project
 * Go to : File -> New -> Project...
-* A wizard opened called _New Project_ : Select Folder Maven -> Maven Project -> Click on Next button
+* A wizard opened called _New Project_ : Select Folder Maven => Maven Project => Click on Next button
 ![New Project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/Wizard_newProject_Maven.png)
 
 * The next step consists to specify the kind of output the new k3 project will be
@@ -27,7 +27,11 @@ This presentation is going to divide in two parts :
     * Select and Click on the next button
 ![Archetype choice](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/Maven_GroupId_Selection.png)
 
-* This is the final step, it consists to feature information about of the new k3 project
+* This is the final step, it consists to feature information about of the new k3 project, fill fields :
+    * Group Id
+    * Artifact Id
+    * Version
+    * Package
 * Click on Finish button
 ![Information about new k3 project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/newArchetypeProject.png)
 
