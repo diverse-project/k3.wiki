@@ -16,5 +16,4 @@ This presentation is going to divide in two parts :
 ### Generate a new K3 project
 * Go to : File -> New -> Project...
 * A wizard opened called _New Project_ : Select Folder Maven -> Maven Project -> Click on Next button
-![New Project](/
-barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/New_Maven_Project.png)
+![New Project](/barais/k3/raw/master/exampleXtendSnapSHot/k3.doc/Img/CreationNewK3Project/New_Maven_Project.png)
