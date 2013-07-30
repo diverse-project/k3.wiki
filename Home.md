@@ -1,6 +1,6 @@
 # What is K3 ?
-**K3** is a new version of Kermeta language.
-It is the state of analysis and development according to prototye cycle .
+**K3** is a new version of Kermeta language.<br>
+It is the state of analysis and development according to prototype cycle.<br>
 K3 should conserve all abilities that the current version of kermeta language owns. But it delegates the action language to [Xtend](http://www.eclipse.org/xtend/).
 
 ## Abilities of Kermeta
