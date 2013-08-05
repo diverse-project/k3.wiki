@@ -32,7 +32,29 @@ We are going to present how "_aspect programming_" should be used with k3<br>
 ## How to use _programming oriented aspect_ in k3?
 1. Add dependency of the precedent project at the _pom.xml_
 2. To have an aspect on a class : 
-    * Add `import fr.inria.triskell.k3.Aspect`
-    * Write aspect class :<br>
-`@Aspect(className=typeof(MyClass))`<br>
-`class MyClassAspect {}`
+```xtend
+package mypackage
+import fr.inria.triskell.k3.Aspect
+import fr.inria.triskell.k3.OverrideAspectMethod
+
+import mypackage.OtherClass
+import mypackage.MyClass
+
+@Aspect(className=typeof(OtherClass))
+class OtherClassAspect {
+
+    def void OverrideOperation () 
+    {...}
+}
+
+@Aspect(className=typeof(MyClass))
+class MyClassAspect extends OtherClassAspect{
+    def void newOperation () 
+    {...}
+
+    @OverrideAspectMethod
+    def void OverrideOperation () 
+    {...}
+}
+```
+
