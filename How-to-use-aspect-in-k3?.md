@@ -36,6 +36,8 @@ import fr.inria.triskell.k3.OverrideAspectMethod
 import mypackage.OtherClass
 import mypackage.MyClass
 
+import static extension mypackage.OtherClassAspect.*
+
 @Aspect(className=typeof(OtherClass))
 class OtherClassAspect {
 
