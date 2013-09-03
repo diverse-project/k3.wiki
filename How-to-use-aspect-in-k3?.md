@@ -55,8 +55,8 @@ class MyClassAspect extends OtherClassAspect {
 
 # How to call the super operation?
 1. Add same that before
-2. Use the keyword **_self** to manipulate element of the aspect
-3. For the super calling, the parent operation shall be specified preceded to keyword ** _super_ **
+2. Use the keyword **"_self"** to manipulate element of the aspect (it is the same behavior that keyword **"this"** but reserved for aspect)
+3. For the super calling, the parent operation shall be specified preceded to keyword **"_super_"**
 ```xtend
 ...
 
