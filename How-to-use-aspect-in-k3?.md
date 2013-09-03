@@ -1,5 +1,5 @@
 # Introduction
-Presentation how " _aspect programming_ " should be used with k3<br>
+Presentation of the good using of the " _aspect programming_ " with k3<br>
 
 # How to write an aspect on a class in k3?
 1. Add **_import_** for annotations
