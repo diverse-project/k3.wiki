@@ -1,7 +1,7 @@
 # Introduction
 Presentation of the good using of the " _aspect programming_ " with k3<br>
 
-# How to write an aspect on a class in k3?
+# Creating an aspect on a class
 1. Add **_import_** for annotations
 2. Add _**import**_ for Class which are going to be aspected
 4. Add annotation : _**Aspect**_ in specifying the source class
