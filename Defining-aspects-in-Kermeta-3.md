@@ -21,7 +21,7 @@ class OtherClassAspect {
 }
 ```
 
-# How to extend an aspect on a class and override function in k3?
+# Extending an aspect on a class and overriding operations
 1. Add same that before
 2. Add annotation : _**Aspect**_ and _**OverrideAspectMethod**_
 3. Add _**import static extension**_ for all class aspected which are used
@@ -53,7 +53,7 @@ class MyClassAspect extends OtherClassAspect {
 }
 ```
 
-# How to call the super operation?
+# Calling the super operation
 1. Add same that before
 2. Use the keyword **"_self"** to manipulate element of the aspect (it is the same behavior that keyword **"this"** but reserved for aspect)
 3. For the super calling, the parent operation shall be specified preceded to keyword **"_super_"**
