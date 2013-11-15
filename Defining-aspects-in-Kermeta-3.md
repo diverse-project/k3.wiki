@@ -2,6 +2,8 @@
 1. Add the annotation _**Aspect**_ on the class corresponding to the aspect
 2. Specify the class to augment using the annotation parameter **className**
 3. Update the imported packages using **ctrl+shift+o**
+
+
 ```xtend
 package mypackage
 
@@ -17,10 +19,30 @@ class OtherClassAspect {
 }
 ```
 
+In an aspect you can use the attributes and operations of both the augmented class and the aspect itself.<br/>
+In aspects **the keyword this must not be used**.
+Instead, the keyword **_self** must be used.
+
+```xtend
+@Aspect(className=typeof(OtherClass))
+class OtherClassAspect {
+   var int foo = 1
+
+    def void display (){
+         // The keyword _self must be used to refer to attributes and operations of the class and aspect.
+         _self.foo = 2
+         _self.callingOnOperationOfOtherClass()
+    }
+}
+```
+
 # Extending an aspect
-1. Follow the previous point
-2. Add annotation : _**Aspect**_ and _**OverrideAspectMethod**_
-3. Add _**import static extension**_ for all class aspected which are used
+
+Extending an aspect can be performed as in Xtend.<br/>
+However, an aspect can inherit from another aspect only!<br/>
+To use the operations and attributes added in a class, you have to import the aspect:
+_import static extension myPkg.AspectName.*_
+
 ```xtend
 package mypackage
 
@@ -52,6 +74,7 @@ class MyClassAspect extends OtherClassAspect {
 
 # Calling a super operation
 A call to a super operation can be done by writing **super_** followed by the name of the operation. Do not forget to use **_self** to handle elements of the class or aspect.
+
 ```xtend
 ...
 
