@@ -17,7 +17,7 @@ class OtherClassAspect {
 }
 ```
 
-# Extending an aspect on a class and overriding operations
+# Extending an aspect
 1. Follow the previous point
 2. Add annotation : _**Aspect**_ and _**OverrideAspectMethod**_
 3. Add _**import static extension**_ for all class aspected which are used
@@ -34,7 +34,7 @@ import static extension mypackage.OtherClassAspect.*
 
 @Aspect(className=typeof(OtherClass))
 class OtherClassAspect {
-    def void display (){
+    def void display(){
          prinln("I am OtherClassAspect")
     }
 }
@@ -44,25 +44,22 @@ class MyClassAspect extends OtherClassAspect {
     // Annotation to tag the operation as an operation 
     // overloading a super operation
     @OverrideAspectMethod
-    def void display (){
+    def void display(){
       println("I am MyClassAspect")
     }
 }
 ```
 
-# Calling the super operation
-1. Add same that before
-2. Use the keyword **"_self"** to manipulate element of the aspect (it is the same behavior that keyword **"this"** but reserved for aspect)
-3. For the super calling, the parent operation shall be specified preceded to keyword **"_super_"**
+# Calling a super operation
+A call to a super operation can be done by writing **super_** followed by the name of the operation. Do not forget to use **_self** to handle elements of the class or aspect.
 ```xtend
 ...
 
 @Aspect(className=typeof(MyClass))
 class MyClassAspect extends OtherClassAspect {
-
-    @OverrideAspectMethod  // Annotation to flag that is overrided
-    def String display (){
-        _self.super_display() // call super operation of the aspect class
+    @OverrideAspectMethod
+    def void display(){
+        _self.super_display()
          prinln("I am MyClassAspect")
     }
 }
