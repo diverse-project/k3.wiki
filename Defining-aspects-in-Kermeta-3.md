@@ -1,10 +1,7 @@
-# Introduction
-Presentation of the good using of the " _aspect programming_ " with k3<br>
-
 # Creating an aspect on a class
-1. Add **_import_** for annotations
-2. Add _**import**_ for Class which are going to be aspected
-4. Add annotation : _**Aspect**_ in specifying the source class
+1. Add the annotation _**Aspect**_ on the class corresponding to the aspect
+2. Specify the class to augment using the annotation parameter **className**
+3. Update the imported packages using **ctrl+shift+o**
 ```xtend
 package mypackage
 
@@ -14,15 +11,14 @@ import mypackage.OtherClass
 
 @Aspect(className=typeof(OtherClass))
 class OtherClassAspect {
-
-    def String display (){
+    def void display (){
          prinln("I am OtherClassAspect")
     }
 }
 ```
 
 # Extending an aspect on a class and overriding operations
-1. Add same that before
+1. Follow the previous point
 2. Add annotation : _**Aspect**_ and _**OverrideAspectMethod**_
 3. Add _**import static extension**_ for all class aspected which are used
 ```xtend
@@ -38,17 +34,18 @@ import static extension mypackage.OtherClassAspect.*
 
 @Aspect(className=typeof(OtherClass))
 class OtherClassAspect {
-
-    def String display (){
+    def void display (){
          prinln("I am OtherClassAspect")
     }
 }
 
 @Aspect(className=typeof(MyClass))
 class MyClassAspect extends OtherClassAspect {
-
-    @OverrideAspectMethod  // Annotation to flag that is overrided
-    def String display (){
+    // Annotation to tag the operation as an operation 
+    // overloading a super operation
+    @OverrideAspectMethod
+    def void display (){
+      println("I am MyClassAspect")
     }
 }
 ```
