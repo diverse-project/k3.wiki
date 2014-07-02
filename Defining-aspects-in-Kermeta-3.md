@@ -11,7 +11,7 @@ import fr.inria.triskell.k3.Aspect
 
 import mypackage.OtherClass
 
-@Aspect(className=typeof(OtherClass))
+@Aspect(className=OtherClass)
 class OtherClassAspect {
     def void display (){
          prinln("I am OtherClassAspect")
@@ -36,7 +36,7 @@ class OtherClassAspect {
 }
 ```
 
-Despite it should be legal, due to a bug in xtend we do not recommand the following 
+Despite it should be legal, due to a bug in xtend we **do not** recommand the following 
 ```
 @Aspect(className=typeof(OtherClass))
 ```
