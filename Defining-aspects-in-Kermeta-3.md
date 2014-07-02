@@ -24,7 +24,7 @@ In aspects **the keyword this must not be used**.
 Instead, the keyword **_self** must be used.
 
 ```xtend
-@Aspect(className=typeof(OtherClass))
+@Aspect(className=OtherClass)
 class OtherClassAspect {
    var int foo = 1
 
@@ -35,6 +35,12 @@ class OtherClassAspect {
     }
 }
 ```
+
+Despite it should be legal, due to a bug in xtend we do not recommand the following 
+```
+@Aspect(className=typeof(OtherClass))
+```
+It may raise strange scope issue, especially in case of aspects defined in several packages.
 
 # Extending an aspect
 
@@ -54,14 +60,14 @@ import mypackage.MyClass
 
 import static extension mypackage.OtherClassAspect.*
 
-@Aspect(className=typeof(OtherClass))
+@Aspect(className=OtherClass)
 class OtherClassAspect {
     def void display(){
       prinln("I am OtherClassAspect")
     }
 }
 
-@Aspect(className=typeof(MyClass))
+@Aspect(className=MyClass)
 class MyClassAspect extends OtherClassAspect {
     // Annotation to tag the operation as an operation 
     // overloading a super operation
@@ -76,7 +82,7 @@ class MyClassAspect extends OtherClassAspect {
 A call to a super operation can be done by writing **super_** followed by the name of the operation. Do not forget to use **_self** to handle elements of the class or aspect.
 
 ```xtend
-@Aspect(className=typeof(MyClass))
+@Aspect(className=MyClass)
 class MyClassAspect extends OtherClassAspect {
     @OverrideAspectMethod
     def void display(){
