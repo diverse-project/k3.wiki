@@ -36,7 +36,7 @@ class OtherClassAspect {
 }
 ```
 
-Despite it should be legal, due to a bug in xtend we **do not** recommand the following 
+Despite it should be legal, due to a bug in xtend, we **do not** recommand the following syntax:
 ```
 @Aspect(className=typeof(OtherClass))
 ```
