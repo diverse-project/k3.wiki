@@ -4,11 +4,12 @@
 
 ## Key features
 ### K3AL
-* __full java compatibility__ : K3 is built on top of Xtend that offers seamless java integration. ([https://github.com/diverse-project/k3/wiki/Java-compatibility](Learn more))
-* __open class mechanism__ : K3 allows to re-open existing classes (or metaclasses) ([https://github.com/diverse-project/k3/wiki/Open-Class](Learn more))
+* __full java compatibility__ : K3 is built on top of Xtend that offers seamless java integration. ([Learn more](https://github.com/diverse-project/k3/wiki/Java-compatibility))
+* __open class mechanism__ : K3 allows to re-open existing classes (or metaclasses) ([Learn More](https://github.com/diverse-project/k3/wiki/Open-Class))
+
 ### K3SLE
 * __model-oriented type system__ : K3SLE's model polymorphism mechanism enables the definition of
-generic model-manipulation tools defined over a model type. ([https://github.com/diverse-project/k3/wiki/Model-Type](Learn more))
+generic model-manipulation tools defined over a model type. 
 
 
 ## Download
@@ -19,11 +20,7 @@ Other distributions links are available on this [download page](https://github.c
 ## Documentation and Tutorials
 * [Creating project](https://github.com/diverse-project/k3/wiki/Creating-a-Kermeta-3-project) Discover the various 
 * [Defining aspects](https://github.com/diverse-project/k3/wiki/Defining-aspects-in-Kermeta-3)
-* [Using design by contract](https://github.com/diverse-project/k3/wiki/Defining-aspects-in-Kermeta-3)
-## Abilities of Kermeta
-* [POA](http://en.wikipedia.org/wiki/Aspect-oriented_programming) : Programmation Oriented Aspect
-* [Design by contract](http://en.wikipedia.org/wiki/Design_by_contract) : analysis invariants, pre and post conditions by means of note
-* File _"project.kp"_ which manage kermeta project dependencies (in K3 it should manage automatically the **pom.xml** linked)
+
 
 ## Plus
 * K3 should be based on Xtend ([Just-in-time compilation](http://en.wikipedia.org/wiki/Just-in-time_compilation))

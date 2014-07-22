@@ -1,7 +1,7 @@
 [**HOME**](Home) > [**DOCUMENTATION**](Documentation and tutorials)
 
 **Tutorials**
-[Creating a Kermeta 3 project](Creating-a-Kermeta-3-project)  
+[Get started](Get started)  
 [Defining-aspects-in-Kermeta-3](Defining-aspects-in-Kermeta-3)
 _Using design by contract (coming soon)_
 
