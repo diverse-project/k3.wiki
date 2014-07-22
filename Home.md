@@ -18,12 +18,7 @@ The easiest way is currently to download the [Gemoc Studio](http://gemoc.org/stu
 Other distributions links are available on this [download page](https://github.com/diverse-project/k3/wiki/Download).
 
 ## Documentation and Tutorials
-* [Creating project](https://github.com/diverse-project/k3/wiki/Creating-a-Kermeta-3-project) Discover the various 
-* [Defining aspects](https://github.com/diverse-project/k3/wiki/Defining-aspects-in-Kermeta-3)
+* [Get started](Get-started) Discover the various 
+* [Defining aspects](Defining-aspects-in-Kermeta-3)
 
-
-## Plus
-* K3 should be based on Xtend ([Just-in-time compilation](http://en.wikipedia.org/wiki/Just-in-time_compilation))
-* Use [Maven](http://maven.apache.org/what-is-maven.html) for compilation tools portability what allows to manipulate kermeta project on ohter IDE than eclipse
-* Interaction with other language based on transformation to byte code should be easier
 
