@@ -1,12 +1,10 @@
 [**HOME**](Home) > [**DOCUMENTATION**](Documentation)
 
 **Tutorials**
-
-[Get started](Get started)  
-[Defining-aspects-in-Kermeta-3](Defining-aspects-in-Kermeta-3)
-_Using design by contract (coming soon)_
+* [Get started](Get started)  
+* [Defining aspects](Defining-aspects-in-Kermeta-3)
+* _Using design by contract (coming soon)_
 
 **Documentation**    
-
-(coming soon)
+* (coming soon)
  
