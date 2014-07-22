@@ -20,8 +20,8 @@ class OtherClassAspect {
 ```
 
 In an aspect you can use the attributes and operations of both the augmented class and the aspect itself.<br/>
-In aspects **the keyword** _**this**_ **must not be used**.
-Instead, the keyword **_self** must be used.
+In aspects **the keyword** "_**this**_" **must not be used**.
+Instead, the keyword "**_self**" must be used.
 
 ```xtend
 @Aspect(className=OtherClass)
