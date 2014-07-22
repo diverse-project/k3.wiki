@@ -12,13 +12,14 @@
 generic model-manipulation tools defined over a model type. 
 
 
-## Download
+## [Download](https://github.com/diverse-project/k3/wiki/Download)
 K3 is distributed as Eclipse package, as Update site or as maven artifacts.
 The easiest way is currently to download the [Gemoc Studio](http://gemoc.org/studio/) that contains the latest stable version of K3.
 Other distributions links are available on this [download page](https://github.com/diverse-project/k3/wiki/Download).
 
-## Documentation and Tutorials
-* [Get started](Get-started) Discover the various 
+## [Documentation and Tutorials](documentation)
+* [Get started](Get-started) Discover the various way to use K3 in your projects
 * [Defining aspects](Defining-aspects-in-Kermeta-3)
+* and much more ...
 
 

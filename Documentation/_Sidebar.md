@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**DOCUMENTATION**](Documentation and tutorials)
+[**HOME**](Home) > [**DOCUMENTATION**](Documentation)
 
 **Tutorials**
 
@@ -7,5 +7,6 @@
 _Using design by contract (coming soon)_
 
 **Documentation**    
+
 (coming soon)
  
