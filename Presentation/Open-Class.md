@@ -26,6 +26,10 @@ This mechanism serves as the basis for the definition of aspects on metamodels e
 intertwined and cross-cutting concerns.
 
 Typical use of such construct are the Visitor and Interpreter design patterns which are implemented in a more elegant and readable way with Aspect Oriented languages than with with classical Object Oriented languages.
-![Object Oriented visitor versus Aspect Oriented visitor](OOVisitor-vs-AOVisitor "Object Oriented visitor versus Aspect Oriented visitor")
 
-Learn more about K3 aspect in this tutorial : (Defining-aspects-in-Kermeta-3)[Defining-aspects-in-Kermeta-3].
+| [[Presentation/images/OOVisitor-vs-AOVisitor.png]] |
+|:------:|
+|Figure. Object Oriented visitor versus Aspect Oriented visitor | 
+
+
+Learn more about K3 aspect in this tutorial : [Defining-aspects-in-Kermeta-3](Defining-aspects-in-Kermeta-3).
