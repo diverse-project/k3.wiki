@@ -27,7 +27,7 @@ intertwined and cross-cutting concerns.
 
 Typical use of such construct are the Visitor and Interpreter design patterns which are implemented in a more elegant and readable way with Aspect Oriented languages than with with classical Object Oriented languages.
 
-| [[Presentation/images/OOVisitor-vs-AOVisitor.png]] |
+| ![](https://raw.githubusercontent.com/wiki/diverse-project/k3/Presentation/images/OOVisitor-vs-AOVisitor.png) |
 |:------:|
 |Figure. Object Oriented visitor versus Aspect Oriented visitor | 
 
