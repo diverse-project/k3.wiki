@@ -1,6 +1,6 @@
-Integrating Kermeta and java code has never been that easy !
+**Integrating Kermeta and java code has never been that easy !**
 
-K3 action language is built as an extension to Xtend that in turn is able to fully reuse existing java bytecode. Java code can be used from Xtend and vice versa.
+K3 action language is built as an extension to Xtend that in turn is able to fully reuse existing java bytecode. **Java code can be used from Xtend/K3 and vice versa**.
 
 :mag: Actually, Xtend generates java code for its classes, so once compiled and deployed you may not even known that it was written in Xtend/K3. If you are curious, you can have a look to the _xtend-gen_ folder to see these generated java classes.
 
