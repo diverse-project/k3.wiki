@@ -4,7 +4,7 @@ K3 workbench comes with several wizard and template facilities to help you start
 
 This can be either by reproducing one of the featured examples or by using the wizards.
 
-We describe here some of the default possibilities. As K3 is java compatible, many other structures are possible.
+We describe here some of the default possibilities. As K3 is [java compatible](Java-compatibility), many other structures are possible.
 
 ## Create K3 eclipse plugin project
 
